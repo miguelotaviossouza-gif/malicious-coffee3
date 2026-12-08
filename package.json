@@ -1,0 +1,8 @@
+{
+  "name": "malicious-coffee",
+  "version": "1.0.0",
+  "description": "Malicious Coffee - teste para Windows",
+  "main": "main.js",
+  "scripts": {"start": "electron ."},
+  "devDependencies": {"electron": "^33.2.1"}
+}

@@ -1,0 +1,11 @@
+MALICIOUS COFFEE - TESTE NO WINDOWS
+
+1. Instale o Node.js LTS em https://nodejs.org (se ainda nao tiver).
+2. Extraia esta pasta do ZIP.
+3. Abra a pasta MaliciousCoffee_Steam_Windows.
+4. Clique na barra de endereco do Explorador, digite cmd e aperte Enter.
+5. Digite: npm install
+6. Quando terminar, digite: npm start
+
+E necessario internet para carregar bibliotecas e fontes externas do jogo.
+Este pacote serve para testar no PC; nao publica o jogo na Steam.

@@ -1,0 +1,30 @@
+newmtl stone_gray
+Kd 0.34 0.36 0.37
+Ka 0.08 0.08 0.08
+Ks 0.18 0.18 0.18
+Ns 24
+newmtl suit_black
+Kd 0.025 0.028 0.032
+Ka 0.01 0.01 0.01
+Ks 0.12 0.12 0.12
+Ns 30
+newmtl hat_black
+Kd 0.012 0.014 0.018
+Ka 0.005 0.005 0.005
+Ks 0.2 0.2 0.2
+Ns 45
+newmtl void_black
+Kd 0.001 0.001 0.002
+Ka 0 0 0
+Ks 0 0 0
+Ns 2
+newmtl teeth
+Kd 0.78 0.77 0.69
+Ka 0.15 0.15 0.13
+Ks 0.1 0.1 0.1
+Ns 12
+newmtl shirt
+Kd 0.48 0.48 0.44
+Ka 0.1 0.1 0.1
+Ks 0.08 0.08 0.08
+Ns 12
